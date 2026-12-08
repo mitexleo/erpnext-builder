@@ -11,8 +11,8 @@
   },
   {
     "url": "https://github.com/frappe/helpdesk",
-    "branch": "main",
-    "release_line": "v1"
+    "branch": "version-16",
+    "release_line": "v16"
   },
   {
     "url": "https://github.com/frappe/telephony",
@@ -24,8 +24,8 @@
   },
   {
     "url": "https://github.com/frappe/crm",
-    "branch": "main",
-    "release_line": "v1"
+    "branch": "version-16",
+    "release_line": "v16"
   },
   {
     "url": "https://github.com/frappe/whatsapp",
