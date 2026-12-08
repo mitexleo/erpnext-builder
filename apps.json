@@ -31,5 +31,10 @@
     "url": "https://github.com/frappe/whatsapp",
     "branch": "develop",
     "release_line": "v1"
+  },
+  {
+    "url": "https://github.com/frappe/insights",
+    "branch": "version-3",
+    "release_line": "v3"
   }
 ]
