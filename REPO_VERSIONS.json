@@ -1,6 +1,6 @@
 {
   "frappe/frappe": "v16.68.0",
-  "frappe/erpnext": "v16.64.0",
+  "frappe/erpnext": "v16.64.1",
   "frappe/hrms": "v16.62.0",
   "frappe/crm": "v16.10.0",
   "frappe/helpdesk": "v16.4.0",
