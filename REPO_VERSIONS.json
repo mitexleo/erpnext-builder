@@ -1,7 +1,7 @@
 {
   "frappe/frappe": "v16.69.1",
   "frappe/erpnext": "v16.64.2",
-  "frappe/hrms": "v16.62.0",
+  "frappe/hrms": "v16.62.1",
   "frappe/crm": "v16.11.0",
   "frappe/helpdesk": "v16.4.0",
   "frappe/telephony": "ce3eed5283b4145c4d9fd9e79f3fc24aff0a5896",
